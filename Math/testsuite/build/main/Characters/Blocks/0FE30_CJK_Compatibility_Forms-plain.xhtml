@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case 0FE30_CJK_Compatibility_Forms</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/Blocks/0FE20_Combining_Half_Marks-plain.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_plain" href="../../toc-plain.xhtml#Characters/">Characters</a> &gt; <a target="toc_plain" href="../../toc-plain.xhtml#Characters/Blocks/">Blocks</a> &gt; 0FE30_CJK_Compatibility_Forms
+   ) </td><td style="text-align: right"><a href="../../Characters/Blocks/0FE50_Small_Form_Variants-plain.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p>
+          N/A
+      </td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML"><mtable>
+  <mtr>
+    <mtd></mtd>
+    <mtd><mtext>FE3</mtext></mtd>
+    <mtd><mtext>FE4</mtext></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>0</mtext></mtd>
+    <mtd><mo>&#65072;</mo></mtd>
+    <mtd><mo>&#65088;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>1</mtext></mtd>
+    <mtd><mo>&#65073;</mo></mtd>
+    <mtd><mo>&#65089;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>2</mtext></mtd>
+    <mtd><mo>&#65074;</mo></mtd>
+    <mtd><mo>&#65090;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>3</mtext></mtd>
+    <mtd><mo>&#65075;</mo></mtd>
+    <mtd><mo>&#65091;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>4</mtext></mtd>
+    <mtd><mo>&#65076;</mo></mtd>
+    <mtd><mo>&#65092;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>5</mtext></mtd>
+    <mtd><mo>&#65077;</mo></mtd>
+    <mtd><mo>&#65093;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>6</mtext></mtd>
+    <mtd><mo>&#65078;</mo></mtd>
+    <mtd><mo>&#65094;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>7</mtext></mtd>
+    <mtd><mo>&#65079;</mo></mtd>
+    <mtd><mo>&#65095;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>8</mtext></mtd>
+    <mtd><mo>&#65080;</mo></mtd>
+    <mtd><mo>&#65096;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>9</mtext></mtd>
+    <mtd><mo>&#65081;</mo></mtd>
+    <mtd><mo>&#65097;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>A</mtext></mtd>
+    <mtd><mo>&#65082;</mo></mtd>
+    <mtd><mo>&#65098;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>B</mtext></mtd>
+    <mtd><mo>&#65083;</mo></mtd>
+    <mtd><mo>&#65099;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>C</mtext></mtd>
+    <mtd><mo>&#65084;</mo></mtd>
+    <mtd><mo>&#65100;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>D</mtext></mtd>
+    <mtd><mo>&#65085;</mo></mtd>
+    <mtd><mo>&#65101;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>E</mtext></mtd>
+    <mtd><mo>&#65086;</mo></mtd>
+    <mtd><mo>&#65102;</mo></mtd>
+  </mtr>
+  <mtr>
+    <mtd><mtext>F</mtext></mtd>
+    <mtd><mo>&#65087;</mo></mtd>
+    <mtd><mo>&#65103;</mo></mtd>
+  </mtr>
+</mtable></math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Blocks/0FE20_Combining_Half_Marks-plain.xhtml";
+		} else {
+		window.location.href = "../../Characters/Blocks/0FE20_Combining_Half_Marks-plain.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Blocks/0FE50_Small_Form_Variants-plain.xhtml";
+		} else {
+		window.location.href = "../../Characters/Blocks/0FE50_Small_Form_Variants-plain.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

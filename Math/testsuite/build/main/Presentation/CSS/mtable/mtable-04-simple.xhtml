@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case mtable-04</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../../Presentation/CSS/mtable/mtable-03-simple.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../../..//overview.html">testsuite</a> &gt; <a target="toc_simple" href="../../../toc-simple.xhtml#Presentation/">Presentation</a> &gt; <a target="toc_simple" href="../../../toc-simple.xhtml#Presentation/CSS/">CSS</a> &gt; <a target="toc_simple" href="../../../toc-simple.xhtml#Presentation/CSS/mtable/">mtable</a> &gt; mtable-04
+   ) </td><td style="text-align: right"><a href="../../../Presentation/CSS/mtable/mtable-05-simple.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="mtable-04.mml">mml file</a>)
+       (<a href="mtable-04-full.xhtml">full</a>) (<a href="mtable-04-simple.xhtml">simple</a>) (<a href="mtable-04-plain.xhtml">plain</a>) (<a href="mtable-04-form.xhtml">form</a>) (<a href="mtable-04-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Presentation/CSS/mtable/mtable-04</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>George Chavchanidze, Opera Software ASA</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>Right hand side of equation should look like mirrored copy of left hand side</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="mtable-04.png" alt="Created by: "></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<mtable frame="solid">
+<mtr><mtd><mi mathvariant="normal">H</mi></mtd><mtd><mi mathvariant="normal">A</mi></mtd></mtr>
+<mtr><mtd><mi mathvariant="normal">T</mi></mtd><mtd><mi mathvariant="normal">I</mi></mtd></mtr>
+<mtr><mtd><mi mathvariant="normal">U</mi></mtd><mtd><mi mathvariant="normal">Y</mi></mtd></mtr>
+</mtable>
+<mo>=</mo>
+<mtable frame="solid">
+<mtr><mtd><mrow><mi mathvariant="normal">A</mi></mrow></mtd><mtd><mrow><mi mathvariant="normal">H</mi></mrow></mtd></mtr>
+<mtr><mtd><mrow><mi mathvariant="normal">I</mi></mrow></mtd><mtd><mrow><mi mathvariant="normal">T</mi></mrow></mtd></mtr>
+<mtr><mtd><mrow><mi mathvariant="normal">Y</mi></mrow></mtd><mtd><mrow><mi mathvariant="normal">U</mi></mrow></mtd></mtr>
+</mtable>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/CSS/mtable/mtable-03-simple.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/CSS/mtable/mtable-03-simple.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/CSS/mtable/mtable-05-simple.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/CSS/mtable/mtable-05-simple.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

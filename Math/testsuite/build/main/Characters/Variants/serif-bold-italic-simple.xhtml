@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case serif-bold-italic</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/Variants/script-simple.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_simple" href="../../toc-simple.xhtml#Characters/">Characters</a> &gt; <a target="toc_simple" href="../../toc-simple.xhtml#Characters/Variants/">Variants</a> &gt; serif-bold-italic
+   ) </td><td style="text-align: right"><a href="../../Characters/Variants/serif-bold-simple.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="serif-bold-italic.mml">mml file</a>)
+       (<a href="serif-bold-italic-full.xhtml">full</a>) (<a href="serif-bold-italic-simple.xhtml">simple</a>) (<a href="serif-bold-italic-plain.xhtml">plain</a>) (<a href="serif-bold-italic-form.xhtml">form</a>) (<a href="serif-bold-italic-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Characters/Variants/serif-bold-italic</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Sam Dooley</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>This file tests how the mathvariant value 'serif-bold-italic' applies to a range of base characters.</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="serif-bold-italic.png" alt="Created by: MathEX"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mstyle mathvariant="bold-italic">
+    <mtable columnalign="left">
+      <mtr>
+        <mtd>
+          <mtext>!"#$%&amp;'()*+,-./0123456789:;&lt;=&gt;?</mtext>
+        </mtd>
+      </mtr>
+      <mtr>
+        <mtd>
+          <mtext>@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_</mtext>
+        </mtd>
+      </mtr>
+      <mtr>
+        <mtd>
+          <mtext>`abcdefghijklmnopqrstuvwxyz{|}~</mtext>
+        </mtd>
+      </mtr>
+      <mtr>
+        <mtd>
+          <mtext>&#x0131;&#x0237;</mtext>
+        </mtd>
+      </mtr>
+      <mtr>
+        <mtd>
+          <mtext>&#x0391;&#x0392;&#x0393;&#x0394;&#x0395;&#x0396;&#x0397;&#x0398;&#x0399;&#x039A;&#x039B;&#x039C;&#x039D;&#x039E;&#x039F;&#x03A0;&#x03A1;&#x03F4;&#x03A3;&#x03A4;&#x03A5;&#x03A6;&#x03A7;&#x03A8;&#x03A9;&#x2207;</mtext>
+        </mtd>
+      </mtr>
+      <mtr>
+        <mtd>
+          <mtext>&#x03B1;&#x03B2;&#x03B3;&#x03B4;&#x03B5;&#x03B6;&#x03B7;&#x03B8;&#x03B9;&#x03BA;&#x03BB;&#x03BC;&#x03BD;&#x03BE;&#x03BF;&#x03C0;&#x03C1;&#x03C2;&#x03C3;&#x03C4;&#x03C5;&#x03C6;&#x03C7;&#x03C8;&#x03C9;&#x2202;</mtext>
+        </mtd>
+      </mtr>
+      <mtr>
+        <mtd>
+          <mtext>&#x03F5;&#x03D1;&#x03F0;&#x03D5;&#x03F1;&#x03D6;&#x03DC;&#x03DD;</mtext>
+        </mtd>
+      </mtr>
+      <mtr>
+        <mtd>
+          <mtext>&#x00B1;&#x00B7;&#x00D7;&#x00F7;&#x2018;&#x2019;&#x201C;&#x201D;&#x2022;&#x2212;&#x2213;&#x2215;&#x2217;&#x2219;&#x2260;&#x2264;&#x2265;&#x22C5;</mtext>
+        </mtd>
+      </mtr>
+    </mtable>
+  </mstyle>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Variants/script-simple.xhtml";
+		} else {
+		window.location.href = "../../Characters/Variants/script-simple.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Variants/serif-bold-simple.xhtml";
+		} else {
+		window.location.href = "../../Characters/Variants/serif-bold-simple.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case greek-italic</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/Symbols/greek-bold-simple.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_simple" href="../../toc-simple.xhtml#Characters/">Characters</a> &gt; <a target="toc_simple" href="../../toc-simple.xhtml#Characters/Symbols/">Symbols</a> &gt; greek-italic
+   ) </td><td style="text-align: right"><a href="../../Characters/Symbols/greek-sans-serif-bold-italic-simple.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="greek-italic.mml">mml file</a>)
+       (<a href="greek-italic-full.xhtml">full</a>) (<a href="greek-italic-simple.xhtml">simple</a>) (<a href="greek-italic-plain.xhtml">plain</a>) (<a href="greek-italic-form.xhtml">form</a>) (<a href="greek-italic-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Characters/Symbols/greek-italic</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Sam Dooley</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>This file tests 'greek-italic' Mathematical Alphanumeric Symbols.</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="greek-italic.png" alt="Created by: MathEX"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mtable columnalign="left">
+    <mtr>
+      <mtd>
+        <mtext>&#x1D6E2;&#x1D6E3;&#x1D6E4;&#x1D6E5;&#x1D6E6;&#x1D6E7;&#x1D6E8;&#x1D6E9;&#x1D6EA;&#x1D6EB;&#x1D6EC;&#x1D6ED;&#x1D6EE;&#x1D6EF;&#x1D6F0;&#x1D6F1;&#x1D6F2;&#x1D6F3;&#x1D6F4;&#x1D6F5;&#x1D6F6;&#x1D6F7;&#x1D6F8;&#x1D6F9;&#x1D6FA;&#x1D6FB;</mtext>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mtext>&#x1D6FC;&#x1D6FD;&#x1D6FE;&#x1D6FF;&#x1D700;&#x1D701;&#x1D702;&#x1D703;&#x1D704;&#x1D705;&#x1D706;&#x1D707;&#x1D708;&#x1D709;&#x1D70A;&#x1D70B;&#x1D70C;&#x1D70D;&#x1D70E;&#x1D70F;&#x1D710;&#x1D711;&#x1D712;&#x1D713;&#x1D714;&#x1D715;&#x1D716;&#x1D717;&#x1D718;&#x1D719;&#x1D71A;&#x1D71B;</mtext>
+      </mtd>
+    </mtr>
+  </mtable>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/greek-bold-simple.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/greek-bold-simple.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/greek-sans-serif-bold-italic-simple.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/greek-sans-serif-bold-italic-simple.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case latin-sans-serif-italic</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/Symbols/latin-sans-serif-bold-plain.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_plain" href="../../toc-plain.xhtml#Characters/">Characters</a> &gt; <a target="toc_plain" href="../../toc-plain.xhtml#Characters/Symbols/">Symbols</a> &gt; latin-sans-serif-italic
+   ) </td><td style="text-align: right"><a href="../../Characters/Symbols/latin-sans-serif-plain.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="latin-sans-serif-italic.png" alt="Created by: MathEX"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mtable columnalign="left">
+    <mtr>
+      <mtd>
+        <mtext>&#x1D608;&#x1D609;&#x1D60A;&#x1D60B;&#x1D60C;&#x1D60D;&#x1D60E;&#x1D60F;&#x1D610;&#x1D611;&#x1D612;&#x1D613;&#x1D614;&#x1D615;&#x1D616;&#x1D617;&#x1D618;&#x1D619;&#x1D61A;&#x1D61B;&#x1D61C;&#x1D61D;&#x1D61E;&#x1D61F;&#x1D620;&#x1D621;</mtext>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mtext>&#x1D622;&#x1D623;&#x1D624;&#x1D625;&#x1D626;&#x1D627;&#x1D628;&#x1D629;&#x1D62A;&#x1D62B;&#x1D62C;&#x1D62D;&#x1D62E;&#x1D62F;&#x1D630;&#x1D631;&#x1D632;&#x1D633;&#x1D634;&#x1D635;&#x1D636;&#x1D637;&#x1D638;&#x1D639;&#x1D63A;&#x1D63B;</mtext>
+      </mtd>
+    </mtr>
+  </mtable>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/latin-sans-serif-bold-plain.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/latin-sans-serif-bold-plain.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/latin-sans-serif-plain.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/latin-sans-serif-plain.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

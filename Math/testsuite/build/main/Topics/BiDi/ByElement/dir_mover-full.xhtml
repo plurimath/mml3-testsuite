@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case dir_mover</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../../Topics/BiDi/ByElement/dir_mmultiscripts-full.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../../..//overview.html">testsuite</a> &gt; <a target="toc_full" href="../../../toc-full.xhtml#Topics/">Topics</a> &gt; <a target="toc_full" href="../../../toc-full.xhtml#Topics/BiDi/">BiDi</a> &gt; <a target="toc_full" href="../../../toc-full.xhtml#Topics/BiDi/ByElement/">ByElement</a> &gt; dir_mover
+   ) </td><td style="text-align: right"><a href="../../../Topics/BiDi/ByElement/dir_mpadded-full.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="dir_mover.mml">mml file</a>)
+       (<a href="dir_mover-full.xhtml">full</a>) (<a href="dir_mover-simple.xhtml">simple</a>) (<a href="dir_mover-plain.xhtml">plain</a>) (<a href="dir_mover-form.xhtml">form</a>) (<a href="dir_mover-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Topics/BiDi/ByElement/dir_mover</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Frédéric WANG</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>This tests dir='rtl' on the mover tag</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="dir_mover.png" alt="Created by: MathPlayer"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<mtable columnlines="solid" rowlines="solid" frame="solid" columnalign="center">
+    <mtr>
+      <mtd><mtext>Test</mtext></mtd>
+      <mtd><mtext style="width:40%">Without dir</mtext></mtd>
+      <mtd><mtext style="width:40%">With dir=rtl</mtext></mtd>
+    </mtr>
+    <mtr>
+      <mtd><mtext>mover (mo with movablelimits=true and displaystyle=false)</mtext></mtd>
+      <mtd>
+          <mover>
+            <mo movablelimits="true">A</mo>
+            <mi>b</mi>
+          </mover>
+        </mtd>
+      <mtd><mstyle dir="rtl">
+          <mover>
+            <mo movablelimits="true">A</mo>
+            <mi>b</mi>
+          </mover>
+        </mstyle></mtd>
+    </mtr>
+</mtable> </math></span><hr></hr><p><b>Source Code</b>:</p><pre>&lt;math xmlns="http://www.w3.org/1998/Math/MathML"&gt;
+&lt;mtable columnlines="solid" rowlines="solid" frame="solid" columnalign="center"&gt;
+    &lt;mtr&gt;
+      &lt;mtd&gt;&lt;mtext&gt;Test&lt;/mtext&gt;&lt;/mtd&gt;
+      &lt;mtd&gt;&lt;mtext style="width:40%"&gt;Without dir&lt;/mtext&gt;&lt;/mtd&gt;
+      &lt;mtd&gt;&lt;mtext style="width:40%"&gt;With dir=rtl&lt;/mtext&gt;&lt;/mtd&gt;
+    &lt;/mtr&gt;
+    &lt;mtr&gt;
+      &lt;mtd&gt;&lt;mtext&gt;mover (mo with movablelimits=true and displaystyle=false)&lt;/mtext&gt;&lt;/mtd&gt;
+      &lt;mtd&gt;
+          &lt;mover&gt;
+            &lt;mo movablelimits="true"&gt;A&lt;/mo&gt;
+            &lt;mi&gt;b&lt;/mi&gt;
+          &lt;/mover&gt;
+        &lt;/mtd&gt;
+      &lt;mtd&gt;&lt;mstyle dir="rtl"&gt;
+          &lt;mover&gt;
+            &lt;mo movablelimits="true"&gt;A&lt;/mo&gt;
+            &lt;mi&gt;b&lt;/mi&gt;
+          &lt;/mover&gt;
+        &lt;/mstyle&gt;&lt;/mtd&gt;
+    &lt;/mtr&gt;
+&lt;/mtable&gt; &lt;/math&gt;</pre><hr></hr><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../../Topics/BiDi/ByElement/dir_mmultiscripts-full.xhtml";
+		} else {
+		window.location.href = "../../../Topics/BiDi/ByElement/dir_mmultiscripts-full.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../../Topics/BiDi/ByElement/dir_mpadded-full.xhtml";
+		} else {
+		window.location.href = "../../../Topics/BiDi/ByElement/dir_mpadded-full.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

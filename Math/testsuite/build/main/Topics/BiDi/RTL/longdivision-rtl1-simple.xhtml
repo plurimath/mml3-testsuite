@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case longdivision-rtl1</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../../Topics/BiDi/LTR/munderover1-simple.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../../..//overview.html">testsuite</a> &gt; <a target="toc_simple" href="../../../toc-simple.xhtml#Topics/">Topics</a> &gt; <a target="toc_simple" href="../../../toc-simple.xhtml#Topics/BiDi/">BiDi</a> &gt; <a target="toc_simple" href="../../../toc-simple.xhtml#Topics/BiDi/RTL/">RTL</a> &gt; longdivision-rtl1
+   ) </td><td style="text-align: right"><a href="../../../Topics/BiDi/RTL/longdivision-rtl2-simple.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="longdivision-rtl1.mml">mml file</a>)
+       (<a href="longdivision-rtl1-full.xhtml">full</a>) (<a href="longdivision-rtl1-simple.xhtml">simple</a>) (<a href="longdivision-rtl1-plain.xhtml">plain</a>) (<a href="longdivision-rtl1-form.xhtml">form</a>) (<a href="longdivision-rtl1-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Topics/BiDi/RTL/longdivision-rtl1</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Abdelshafi Bekhit, Mathematics for primary grade IV, Province Cairo of Egypt and the same in Arabic probably.</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>Long Devision for dividing two numbers. The example shows how the division of 1320/11 is performed to obtain the result 120, 
+  and the output of subtraction is zero (صفر).
+ This example is in Arabic language and it is set in an overall RTL context.
+  The authors of the school-book are: Dr. Fayez Mourad Mina; Dr. Ahmed Mohamed Sid-Ahmed; Dr. Jean Michel Hanna
+	and the publisher: Dar Al-Shaab foundation, City: Cairo, year: 2008, and the filing No.is 2008/10315.
+	See also <a href="http://www.skoool.com.eg/Default.aspx?tabid=88">Online School</a>, and <a href="http://www.skoool.com.eg/Default.aspx?tabid=88">ELearning-Ministry of Education, Egypt</a> 
+ </td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="longdivision-rtl1.png" alt="Created by: MathPlayer"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" dir="rtl">
+<mlongdiv longdivstyle="stackedleftlinetop">
+  <mn> ١١ </mn>
+  <mn> ١٢٠</mn>
+  <msgroup>
+    <mn> ١٣٢٠</mn>
+    <msrow position="2"><mn> ١١</mn> <mo>-</mo> </msrow>
+  </msgroup>
+  <msline length="2" position="2"></msline>
+  <msgroup position="1">
+    <mn> ٢٢</mn>
+    <msrow> <mn> ٢٢</mn><mo>-</mo> </msrow>
+    <msline length="2"></msline>
+  </msgroup>
+  <mn>صفر</mn>
+</mlongdiv>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../../Topics/BiDi/LTR/munderover1-simple.xhtml";
+		} else {
+		window.location.href = "../../../Topics/BiDi/LTR/munderover1-simple.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../../Topics/BiDi/RTL/longdivision-rtl2-simple.xhtml";
+		} else {
+		window.location.href = "../../../Topics/BiDi/RTL/longdivision-rtl2-simple.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

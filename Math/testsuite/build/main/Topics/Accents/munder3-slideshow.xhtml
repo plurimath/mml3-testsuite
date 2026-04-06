@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case munder3</title>
+ <meta http-equiv="Refresh" content="1;url=../../Topics/Accents/munder4-slideshow.xhtml"></meta></head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Topics/Accents/munder2-slideshow.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_slideshow" href="../../toc-slideshow.xhtml#Topics/">Topics</a> &gt; <a target="toc_slideshow" href="../../toc-slideshow.xhtml#Topics/Accents/">Accents</a> &gt; munder3
+   ) </td><td style="text-align: right"><a href="../../Topics/Accents/munder4-slideshow.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="munder3.mml">mml file</a>)
+       (<a href="munder3-full.xhtml">full</a>) (<a href="munder3-simple.xhtml">simple</a>) (<a href="munder3-plain.xhtml">plain</a>) (<a href="munder3-form.xhtml">form</a>) (<a href="munder3-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Topics/Accents/munder3</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Sam Dooley</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>Test circ accent and accentunder=false on mstyle, munder, mo.</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="munder3.png" alt="Created by: "></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mstyle mathsize="200%" displaystyle="false">
+    <munder>
+        <mi>x</mi>
+        <mo> &#x02C6; </mo>
+    </munder>
+    <mo> &#x2260; </mo>
+    <mstyle accentunder="false">
+        <munder>
+            <mi>x</mi>
+            <mo> &#x02C6; </mo>
+        </munder>
+    </mstyle>
+    <mo> &#x003D; </mo>
+    <munder accentunder="false">
+        <mi>x</mi>
+        <mo> &#x02C6; </mo>
+    </munder>
+    <mo> &#x003D; </mo>
+    <munder>
+        <mi>x</mi>
+        <mo accent="false"> &#x02C6; </mo>
+    </munder>
+  </mstyle>
+</math></span><hr></hr><p><b>Source Code</b>:</p><pre>&lt;math xmlns="http://www.w3.org/1998/Math/MathML"&gt;
+  &lt;mstyle mathsize="200%" displaystyle="false"&gt;
+    &lt;munder&gt;
+        &lt;mi&gt;x&lt;/mi&gt;
+        &lt;mo&gt; &amp;#x02C6; &lt;/mo&gt;
+    &lt;/munder&gt;
+    &lt;mo&gt; &amp;#x2260; &lt;/mo&gt;
+    &lt;mstyle accentunder="false"&gt;
+        &lt;munder&gt;
+            &lt;mi&gt;x&lt;/mi&gt;
+            &lt;mo&gt; &amp;#x02C6; &lt;/mo&gt;
+        &lt;/munder&gt;
+    &lt;/mstyle&gt;
+    &lt;mo&gt; &amp;#x003D; &lt;/mo&gt;
+    &lt;munder accentunder="false"&gt;
+        &lt;mi&gt;x&lt;/mi&gt;
+        &lt;mo&gt; &amp;#x02C6; &lt;/mo&gt;
+    &lt;/munder&gt;
+    &lt;mo&gt; &amp;#x003D; &lt;/mo&gt;
+    &lt;munder&gt;
+        &lt;mi&gt;x&lt;/mi&gt;
+        &lt;mo accent="false"&gt; &amp;#x02C6; &lt;/mo&gt;
+    &lt;/munder&gt;
+  &lt;/mstyle&gt;
+&lt;/math&gt;</pre><hr></hr><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Topics/Accents/munder2-slideshow.xhtml";
+		} else {
+		window.location.href = "../../Topics/Accents/munder2-slideshow.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Topics/Accents/munder4-slideshow.xhtml";
+		} else {
+		window.location.href = "../../Topics/Accents/munder4-slideshow.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

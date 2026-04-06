@@ -1,0 +1,79 @@
+= W3C MathML 3 Testsuite
+
+This repository contains a local mirror of the W3C MathML 3 Full Testsuite,
+scraped from https://www.w3.org/Math/testsuite/build/main/overview.html .
+
+== Source
+
+* URL: https://www.w3.org/Math/testsuite/build/main/overview.html
+* Base URL: `https://www.w3.org/Math/testsuite/build/`
+* Original testsuite runner: http://i2geo.net/mml-testsuite/main/
+
+== Contents
+
+[cols="2,1",options="header"]
+|===
+|Directory/Category |Description
+|Characters           |Character/block tests (Blocks, Symbols, Variants, EntityNames, NumericRefs, UTF8)
+|Content             |Content MathML element tests (ArithmeticAlgebraLogic, BasicContentElements, Calculus, etc.)
+|StrictContent       |Strict Content MathML tests
+|Presentation        |Presentation MathML element tests (CSS, GeneralLayout, ScriptsAndLimits, TablesAndMatrices, TokenElements)
+|General             |General tests (Clipboard, GenAttribs, Math)
+|ErrorHandling       |Error handling tests (BadAttribs, BadChildren, BadEntities, BadTags, MathML1mtable, NumChildren)
+|Topics             |Topic-specific tests (BiDi, LineBreak, StretchyChars, Accents, Nesting)
+|TortureTests       |Large/complex expression tests
+|===
+
+== File Types
+
+* `.mml` — Raw MathML source (primary test data)
+* `.xhtml` — Test page in 5 view variants: `full`, `full5`, `simple`, `plain`, `form`, `slideshow`
+* `.png` / `.gif` — Reference rendering images (some tests share these)
+
+== Known Issues
+
+* 43 URLs in the original testsuite return 404 (missing `full5` variants, some malformed links, etc.).
+  These are broken on the W3C server and cannot be downloaded.
+* The scraper (`scrape.py`) is idempotent — re-running it only downloads missing files.
+
+== License
+
+This testsuite is made available by the copyright holders under the
+https://www.w3.org/copyright/test-suite-license-2008/[W3C Test Suite License (2008 version)].
+The testsuite was created circa 2012; per that license you are permitted to copy
+and distribute the contents for any purpose and without fee or royalty, provided
+you include the following on all copies you use:
+
+1. A link or URL to the original document: +
+   https://www.w3.org/Math/testsuite/build/main/overview.html
+
+2. The pre-existing copyright notice (verbatim from the license): +
++
+--
+Copyright pass:[©] 2012 https://www.w3.org/[World Wide Web Consortium],
+(https://www.csail.mit.edu/[MIT],
+https://www.ercim.eu/[ERCIM],
+https://www.keio.ac.jp/[Keio],
+https://ev.buaa.edu.cn/[Beihang]) and others.
+All Rights Reserved.
+pass:[https://www.w3.org/copyright/test-suites-licenses/]
+--
+
+3. Attribution to the original author where it appears in the test files
+   (e.g. _Author: David Carlisle_, per each test file).
+
+The tests themselves shall NOT be changed. The W3C name and trademarks may not be
+used in advertising without prior written permission.
+
+This work is provided AS IS without warranty; see the license for details.
+
+== Scraping
+
+[source,bash]
+----
+# Install dependency
+pip install aiohttp
+
+# Run the scraper (idempotent)
+python3 scrape.py
+----

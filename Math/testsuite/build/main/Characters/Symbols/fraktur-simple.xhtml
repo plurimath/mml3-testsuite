@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case fraktur</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/Symbols/fraktur-bold-simple.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_simple" href="../../toc-simple.xhtml#Characters/">Characters</a> &gt; <a target="toc_simple" href="../../toc-simple.xhtml#Characters/Symbols/">Symbols</a> &gt; fraktur
+   ) </td><td style="text-align: right"><a href="../../Characters/Symbols/greek-bold-italic-simple.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="fraktur.mml">mml file</a>)
+       (<a href="fraktur-full.xhtml">full</a>) (<a href="fraktur-simple.xhtml">simple</a>) (<a href="fraktur-plain.xhtml">plain</a>) (<a href="fraktur-form.xhtml">form</a>) (<a href="fraktur-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Characters/Symbols/fraktur</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Sam Dooley</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>This file tests 'fraktur' Mathematical Alphanumeric Symbols.</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="fraktur.png" alt="Created by: MathEX"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mtable columnalign="left">
+    <mtr>
+      <mtd>
+        <mtext>&#x1D504;&#x1D505;&#x212D;&#x1D507;&#x1D508;&#x1D509;&#x1D50A;&#x210C;&#x2111;&#x1D50D;&#x1D50E;&#x1D50F;&#x1D510;&#x1D511;&#x1D512;&#x1D513;&#x1D514;&#x211C;&#x1D516;&#x1D517;&#x1D518;&#x1D519;&#x1D51A;&#x1D51B;&#x1D51C;&#x2128;</mtext>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mtext>&#x1D51E;&#x1D51F;&#x1D520;&#x1D521;&#x1D522;&#x1D523;&#x1D524;&#x1D525;&#x1D526;&#x1D527;&#x1D528;&#x1D529;&#x1D52A;&#x1D52B;&#x1D52C;&#x1D52D;&#x1D52E;&#x1D52F;&#x1D530;&#x1D531;&#x1D532;&#x1D533;&#x1D534;&#x1D535;&#x1D536;&#x1D537;</mtext>
+      </mtd>
+    </mtr>
+  </mtable>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/fraktur-bold-simple.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/fraktur-bold-simple.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/greek-bold-italic-simple.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/greek-bold-italic-simple.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

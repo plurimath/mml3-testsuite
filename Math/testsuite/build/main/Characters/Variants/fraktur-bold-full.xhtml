@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case fraktur-bold</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/Variants/double-struck-full.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_full" href="../../toc-full.xhtml#Characters/">Characters</a> &gt; <a target="toc_full" href="../../toc-full.xhtml#Characters/Variants/">Variants</a> &gt; fraktur-bold
+   ) </td><td style="text-align: right"><a href="../../Characters/Variants/fraktur-full.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="fraktur-bold.mml">mml file</a>)
+       (<a href="fraktur-bold-full.xhtml">full</a>) (<a href="fraktur-bold-simple.xhtml">simple</a>) (<a href="fraktur-bold-plain.xhtml">plain</a>) (<a href="fraktur-bold-form.xhtml">form</a>) (<a href="fraktur-bold-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Characters/Variants/fraktur-bold</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Sam Dooley</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>This file tests how the mathvariant value 'fraktur-bold' applies to a range of base characters.</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="fraktur-bold.png" alt="Created by: MathEX"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mstyle mathvariant="bold-fraktur">
+    <mtable columnalign="left">
+      <mtr>
+        <mtd>
+          <mtext>ABCDEFGHIJKLMNOPQRSTUVWXYZ</mtext>
+        </mtd>
+      </mtr>
+      <mtr>
+        <mtd>
+          <mtext>abcdefghijklmnopqrstuvwxyz</mtext>
+        </mtd>
+      </mtr>
+    </mtable>
+  </mstyle>
+</math></span><hr></hr><p><b>Source Code</b>:</p><pre>&lt;math xmlns="http://www.w3.org/1998/Math/MathML"&gt;
+  &lt;mstyle mathvariant="bold-fraktur"&gt;
+    &lt;mtable columnalign="left"&gt;
+      &lt;mtr&gt;
+        &lt;mtd&gt;
+          &lt;mtext&gt;ABCDEFGHIJKLMNOPQRSTUVWXYZ&lt;/mtext&gt;
+        &lt;/mtd&gt;
+      &lt;/mtr&gt;
+      &lt;mtr&gt;
+        &lt;mtd&gt;
+          &lt;mtext&gt;abcdefghijklmnopqrstuvwxyz&lt;/mtext&gt;
+        &lt;/mtd&gt;
+      &lt;/mtr&gt;
+    &lt;/mtable&gt;
+  &lt;/mstyle&gt;
+&lt;/math&gt;</pre><hr></hr><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Variants/double-struck-full.xhtml";
+		} else {
+		window.location.href = "../../Characters/Variants/double-struck-full.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Variants/fraktur-full.xhtml";
+		} else {
+		window.location.href = "../../Characters/Variants/fraktur-full.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

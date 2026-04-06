@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case clipboard1</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/UTF8/z-form.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_form" href="../../toc-form.xhtml#General/">General</a> &gt; <a target="toc_form" href="../../toc-form.xhtml#General/Clipboard/">Clipboard</a> &gt; clipboard1
+   ) </td><td style="text-align: right"><a href="../../General/Clipboard/clipboard2-form.xhtml">
+    next</a></td><td style="text-align:right"><a href="http://i2geo.net/mml-testsuite/main//resultDialog">
+    (show test run result)
+  </a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="clipboard1.mml">mml file</a>)
+       (<a href="clipboard1-full.xhtml">full</a>) (<a href="clipboard1-simple.xhtml">simple</a>) (<a href="clipboard1-plain.xhtml">plain</a>) (<a href="clipboard1-form.xhtml">form</a>) (<a href="clipboard1-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>General/Clipboard/clipboard1</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td>$Id: clipboard1-form.xhtml,v 1.52 2012/02/14 14:51:06 polx Exp $</td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Paul Libbrecht, DFKI GmbH</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>Simple math expression; copying it should yield the flavours
+    for generic MathML (Windows: MathML, MacOSX: public.mathml, 
+    MIME: application/mathml+xml) 
+    and for MathML Presentation (Windows: MathML Presentation,
+      MacOSX: public.mathml.presentation, MIME: application/mathml-presentation+xml).
+    Optionnally the MathML code may be in plain text.<br></br>
+    Use a clipboard introspector to proof it. 
+    We are told that ClipboardViewer in MacOSX developer tools' examples 
+    or ClipSpy on Windows can do this work.
+    See also <a href="http://www.activemath.org/~paul/DropItTester/">DropItTester</a>.</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr><td colspan="2"><form id="test-form" method="post" action="http://i2geo.net/mml-testsuite/main//test"><p><input type="hidden" name="path" value="testsuite/General/Clipboard/clipboard1"></input><nobr><input id="result-passed" type="radio" name="result" value="passed"></input>passed (p)            </nobr><nobr><input id="result-failed" type="radio" name="result" value="failed"></input>failed (f)            </nobr><nobr><input id="result-not-tested" type="radio" name="result" value="not-tested"></input>not-tested (n)        </nobr><nobr><input id="result-broken" type="radio" name="result" value="broken"></input>broken-test (b)       </nobr><nobr><input id="result-some" type="radio" name="result" value="some"></input>some parts pass (s)   </nobr><input type="submit" value="next"></input></p></form></td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="clipboard1.png" alt="Created by: MathPlayer"></img></td></tr></table></td><td><p><b>Your browser's rendering</b>:</p><div style="font-size:120%; text-align:left;width:12em"><math xmlns="http://www.w3.org/1998/Math/MathML"> 
+  <mfrac>
+    <mi>x</mi>
+    <mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow>
+  </mfrac>
+</math></div></td></tr></table><hr></hr><p><b>Source Code</b>:</p><pre>&lt;math xmlns="http://www.w3.org/1998/Math/MathML"&gt; 
+  &lt;mfrac&gt;
+    &lt;mi&gt;x&lt;/mi&gt;
+    &lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;
+  &lt;/mfrac&gt;
+&lt;/math&gt;</pre><hr></hr><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+    
+    if (!myEvent) {
+      myEvent = window.event;	
+    }
+    if ( false ) { return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;} else if (myEvent.keyCode==39) { gotoNext(); return false; }
+  else if (myEvent.keyCode==80) { setResultAndGo("result-passed"); }
+  else if (myEvent.keyCode==70) { setResultAndGo("result-failed"); }
+  else if (myEvent.keyCode==78) { setResultAndGo("result-not-tested"); }
+  else if (myEvent.keyCode==66) { setResultAndGo("result-broken"); }
+  else if (myEvent.keyCode==83) { setResultAndGo("result-some"); }
+  else return true;
+  return false;
+  }
+  
+  if(document.getElementsByTagName) {
+  	if (!document.all) {
+  		
+  		if(false) {return true;}
+    else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+      else if (myEvent.which==80) { setResultAndGo("result-passed"); }
+      else if (myEvent.which==70) { setResultAndGo("result-failed"); }
+      else if (myEvent.which==78) { setResultAndGo("result-not-tested"); }
+      else if (myEvent.which==66) { setResultAndGo("result-broken"); }
+      else if (myEvent.which==83) { setResultAndGo("result-some"); }
+      else return true;
+      return false;	
+  	}
+  }  
+}
+  
+function makeSureWeFocus() {
+  document.getElementById("test-form").focus();
+}
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/UTF8/z-form.xhtml";
+		} else {
+		window.location.href = "../../Characters/UTF8/z-form.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../General/Clipboard/clipboard2-form.xhtml";
+		} else {
+		window.location.href = "../../General/Clipboard/clipboard2-form.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

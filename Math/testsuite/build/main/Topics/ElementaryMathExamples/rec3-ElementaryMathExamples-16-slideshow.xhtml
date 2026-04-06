@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case rec3-ElementaryMathExamples-16</title>
+ <meta http-equiv="Refresh" content="1;url=../../Topics/ElementaryMathExamples/rec3-ElementaryMathExamples-17-slideshow.xhtml"></meta></head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Topics/ElementaryMathExamples/rec3-ElementaryMathExamples-15-slideshow.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_slideshow" href="../../toc-slideshow.xhtml#Topics/">Topics</a> &gt; <a target="toc_slideshow" href="../../toc-slideshow.xhtml#Topics/ElementaryMathExamples/">ElementaryMathExamples</a> &gt; rec3-ElementaryMathExamples-16
+   ) </td><td style="text-align: right"><a href="../../Topics/ElementaryMathExamples/rec3-ElementaryMathExamples-17-slideshow.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="rec3-ElementaryMathExamples-16.mml">mml file</a>)
+       (<a href="rec3-ElementaryMathExamples-16-full.xhtml">full</a>) (<a href="rec3-ElementaryMathExamples-16-simple.xhtml">simple</a>) (<a href="rec3-ElementaryMathExamples-16-plain.xhtml">plain</a>) (<a href="rec3-ElementaryMathExamples-16-form.xhtml">form</a>) (<a href="rec3-ElementaryMathExamples-16-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Topics/ElementaryMathExamples/rec3-ElementaryMathExamples-16</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>MathML3</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>MathML3 specification example</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="rec3-ElementaryMathExamples-16.png" alt="Created by: MathML REC"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML" decimalpoint=",">
+
+<mlongdiv longdivstyle="stackedleftleft">
+  <mn> 3 </mn>
+  <mn> 435,3</mn>
+
+  <mn> 1306</mn>
+
+  <msgroup position="2" shift="-1">
+    <msgroup>
+      <mn> 12</mn>
+      <msline length="2"></msline>
+    </msgroup>
+    <msgroup>
+      <mn> 10</mn>
+      <mn> 9</mn>
+      <msline length="2"></msline>
+    </msgroup>
+    <msgroup>
+      <mn> 16</mn>
+      <mn> 15</mn>
+      <msline length="2"></msline>
+      <mn> 1,0</mn>           
+    </msgroup>
+    <msgroup position="-1">   
+       <mn> 9</mn>
+      <msline length="3"></msline>
+      <mn> 1</mn>
+    </msgroup>
+  </msgroup>
+</mlongdiv>
+
+</math></span><hr></hr><p><b>Source Code</b>:</p><pre>&lt;math xmlns="http://www.w3.org/1998/Math/MathML" decimalpoint=","&gt;
+
+&lt;mlongdiv longdivstyle="stackedleftleft"&gt;
+  &lt;mn&gt; 3 &lt;/mn&gt;
+  &lt;mn&gt; 435,3&lt;/mn&gt;
+
+  &lt;mn&gt; 1306&lt;/mn&gt;
+
+  &lt;msgroup position="2" shift="-1"&gt;
+    &lt;msgroup&gt;
+      &lt;mn&gt; 12&lt;/mn&gt;
+      &lt;msline length="2"/&gt;
+    &lt;/msgroup&gt;
+    &lt;msgroup&gt;
+      &lt;mn&gt; 10&lt;/mn&gt;
+      &lt;mn&gt; 9&lt;/mn&gt;
+      &lt;msline length="2"/&gt;
+    &lt;/msgroup&gt;
+    &lt;msgroup&gt;
+      &lt;mn&gt; 16&lt;/mn&gt;
+      &lt;mn&gt; 15&lt;/mn&gt;
+      &lt;msline length="2"/&gt;
+      &lt;mn&gt; 1,0&lt;/mn&gt;           &lt;!-- aligns on ',', not the right edge ('0') --&gt;
+    &lt;/msgroup&gt;
+    &lt;msgroup position="-1"&gt;   &lt;!-- extra shift to move to the right of the "," --&gt;
+       &lt;mn&gt; 9&lt;/mn&gt;
+      &lt;msline length="3"/&gt;
+      &lt;mn&gt; 1&lt;/mn&gt;
+    &lt;/msgroup&gt;
+  &lt;/msgroup&gt;
+&lt;/mlongdiv&gt;
+
+&lt;/math&gt;</pre><hr></hr><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Topics/ElementaryMathExamples/rec3-ElementaryMathExamples-15-slideshow.xhtml";
+		} else {
+		window.location.href = "../../Topics/ElementaryMathExamples/rec3-ElementaryMathExamples-15-slideshow.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Topics/ElementaryMathExamples/rec3-ElementaryMathExamples-17-slideshow.xhtml";
+		} else {
+		window.location.href = "../../Topics/ElementaryMathExamples/rec3-ElementaryMathExamples-17-slideshow.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

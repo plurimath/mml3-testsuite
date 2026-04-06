@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case mprescripts-03</title>
+ <meta http-equiv="Refresh" content="1;url=../../../Presentation/CSS/mprescripts/mprescripts-04-slideshow.xhtml"></meta></head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../../Presentation/CSS/mprescripts/mprescripts-02-slideshow.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../../..//overview.html">testsuite</a> &gt; <a target="toc_slideshow" href="../../../toc-slideshow.xhtml#Presentation/">Presentation</a> &gt; <a target="toc_slideshow" href="../../../toc-slideshow.xhtml#Presentation/CSS/">CSS</a> &gt; <a target="toc_slideshow" href="../../../toc-slideshow.xhtml#Presentation/CSS/mprescripts/">mprescripts</a> &gt; mprescripts-03
+   ) </td><td style="text-align: right"><a href="../../../Presentation/CSS/mprescripts/mprescripts-04-slideshow.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="mprescripts-03.mml">mml file</a>)
+       (<a href="mprescripts-03-full.xhtml">full</a>) (<a href="mprescripts-03-simple.xhtml">simple</a>) (<a href="mprescripts-03-plain.xhtml">plain</a>) (<a href="mprescripts-03-form.xhtml">form</a>) (<a href="mprescripts-03-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Presentation/CSS/mprescripts/mprescripts-03</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>George Chavchanidze, Opera Software ASA</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>Right hand side of equation should look like mirrored copy of left hand side</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="mprescripts-03.png" alt="Created by: "></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<mmultiscripts>
+<mi mathvariant="normal">A</mi>
+<mprescripts></mprescripts>
+<mi mathvariant="normal">Y</mi>
+<none></none>
+</mmultiscripts>
+<mo>=</mo>
+<msub>
+<mi mathvariant="normal">A</mi>
+<mi mathvariant="normal">Y</mi>
+</msub>
+</math></span><hr></hr><p><b>Source Code</b>:</p><pre>&lt;math xmlns="http://www.w3.org/1998/Math/MathML" display="block"&gt;
+&lt;mmultiscripts&gt;
+&lt;mi mathvariant="normal"&gt;A&lt;/mi&gt;
+&lt;mprescripts/&gt;
+&lt;mi mathvariant="normal"&gt;Y&lt;/mi&gt;
+&lt;none/&gt;
+&lt;/mmultiscripts&gt;
+&lt;mo&gt;=&lt;/mo&gt;
+&lt;msub&gt;
+&lt;mi mathvariant="normal"&gt;A&lt;/mi&gt;
+&lt;mi mathvariant="normal"&gt;Y&lt;/mi&gt;
+&lt;/msub&gt;
+&lt;/math&gt;</pre><hr></hr><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/CSS/mprescripts/mprescripts-02-slideshow.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/CSS/mprescripts/mprescripts-02-slideshow.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/CSS/mprescripts/mprescripts-04-slideshow.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/CSS/mprescripts/mprescripts-04-slideshow.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

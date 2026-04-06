@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case latin-bold</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/Symbols/latin-bold-italic-simple.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_simple" href="../../toc-simple.xhtml#Characters/">Characters</a> &gt; <a target="toc_simple" href="../../toc-simple.xhtml#Characters/Symbols/">Symbols</a> &gt; latin-bold
+   ) </td><td style="text-align: right"><a href="../../Characters/Symbols/latin-italic-simple.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="latin-bold.mml">mml file</a>)
+       (<a href="latin-bold-full.xhtml">full</a>) (<a href="latin-bold-simple.xhtml">simple</a>) (<a href="latin-bold-plain.xhtml">plain</a>) (<a href="latin-bold-form.xhtml">form</a>) (<a href="latin-bold-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>Characters/Symbols/latin-bold</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Sam Dooley</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>This file tests 'latin-bold' Mathematical Alphanumeric Symbols.</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="latin-bold.png" alt="Created by: MathEX"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mtable columnalign="left">
+    <mtr>
+      <mtd>
+        <mtext>&#x1D400;&#x1D401;&#x1D402;&#x1D403;&#x1D404;&#x1D405;&#x1D406;&#x1D407;&#x1D408;&#x1D409;&#x1D40A;&#x1D40B;&#x1D40C;&#x1D40D;&#x1D40E;&#x1D40F;&#x1D410;&#x1D411;&#x1D412;&#x1D413;&#x1D414;&#x1D415;&#x1D416;&#x1D417;&#x1D418;&#x1D419;</mtext>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mtext>&#x1D41A;&#x1D41B;&#x1D41C;&#x1D41D;&#x1D41E;&#x1D41F;&#x1D420;&#x1D421;&#x1D422;&#x1D423;&#x1D424;&#x1D425;&#x1D426;&#x1D427;&#x1D428;&#x1D429;&#x1D42A;&#x1D42B;&#x1D42C;&#x1D42D;&#x1D42E;&#x1D42F;&#x1D430;&#x1D431;&#x1D432;&#x1D433;</mtext>
+      </mtd>
+    </mtr>
+  </mtable>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/latin-bold-italic-simple.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/latin-bold-italic-simple.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/latin-italic-simple.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/latin-italic-simple.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

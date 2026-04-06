@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case munder_colors</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../../Presentation/ScriptsAndLimits/munder/munder2-plain.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../../..//overview.html">testsuite</a> &gt; <a target="toc_plain" href="../../../toc-plain.xhtml#Presentation/">Presentation</a> &gt; <a target="toc_plain" href="../../../toc-plain.xhtml#Presentation/ScriptsAndLimits/">ScriptsAndLimits</a> &gt; <a target="toc_plain" href="../../../toc-plain.xhtml#Presentation/ScriptsAndLimits/munder/">munder</a> &gt; munder_colors
+   ) </td><td style="text-align: right"><a href="../../../Presentation/ScriptsAndLimits/munderover/munderover_colors-plain.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="munder_colors.png" alt="Created by: latex"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mrow>
+    <munder><mi>X</mi><mi>a</mi></munder><mo>,</mo>
+    <munder><mi>X</mi><mi mathcolor="#FF0000">a</mi></munder><mo>,</mo>
+    <munder mathcolor="#FF0000"><mi>X</mi><mi>a</mi></munder><mo>,</mo>
+    <munder><mi>X</mi><mi mathbackground="#80FF80">a</mi></munder><mo>,</mo>
+    <munder mathbackground="#80FF80"><mi>X</mi><mi>a</mi></munder>
+  </mrow>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/ScriptsAndLimits/munder/munder2-plain.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/ScriptsAndLimits/munder/munder2-plain.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/ScriptsAndLimits/munderover/munderover_colors-plain.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/ScriptsAndLimits/munderover/munderover_colors-plain.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

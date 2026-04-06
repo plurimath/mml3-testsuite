@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1 plus MathML 2.0//EN" "http://www.w3.org/Math/DTD/mathml2/xhtml-math11-f.dtd"><html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case q</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/EntityNames/p-plain.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_plain" href="../../toc-plain.xhtml#Characters/">Characters</a> &gt; <a target="toc_plain" href="../../toc-plain.xhtml#Characters/EntityNames/">EntityNames</a> &gt; q
+   ) </td><td style="text-align: right"><a href="../../Characters/EntityNames/r-plain.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="q.png" alt="Created by: XML Entitites WD"></img></td></tr></table></td><td><p><b>Your browser's rendering</b>:</p><div style="font-size:120%; text-align:left;width:12em"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+         <mtable>
+            <mtr>
+               <mtd>
+                  <mtext>qfr</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &qfr;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>Qfr</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &Qfr;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>qint</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &qint;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>qopf</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &qopf;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>Qopf</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &Qopf;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>qprime</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &qprime;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>qscr</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &qscr;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>Qscr</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &Qscr;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>quaternions</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &quaternions;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>quatint</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &quatint;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>quest</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &quest;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>questeq</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &questeq;
+                  </mo>
+               </mtd>
+            </mtr>
+            <mtr>
+               <mtd>
+                  <mtext>quot</mtext>
+               </mtd>
+               <mtd>
+                  <mo>
+                     &quot;
+                  </mo>
+               </mtd>
+            </mtr>
+         </mtable>
+      </math></div></td></tr></table><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/EntityNames/p-plain.xhtml";
+		} else {
+		window.location.href = "../../Characters/EntityNames/p-plain.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Characters/EntityNames/r-plain.xhtml";
+		} else {
+		window.location.href = "../../Characters/EntityNames/r-plain.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

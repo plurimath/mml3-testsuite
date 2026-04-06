@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case mathAdisplay2</title>
+ <meta http-equiv="Refresh" content="1;url=../../General/Math/mathAmacros1-slideshow.xhtml"></meta></head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../General/Math/mathAdisplay1-slideshow.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_slideshow" href="../../toc-slideshow.xhtml#General/">General</a> &gt; <a target="toc_slideshow" href="../../toc-slideshow.xhtml#General/Math/">Math</a> &gt; mathAdisplay2
+   ) </td><td style="text-align: right"><a href="../../General/Math/mathAmacros1-slideshow.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td style="text-align: right" valign="top">Alternatives:</td><td>
+      (<a href="mathAdisplay2.mml">mml file</a>)
+       (<a href="mathAdisplay2-full.xhtml">full</a>) (<a href="mathAdisplay2-simple.xhtml">simple</a>) (<a href="mathAdisplay2-plain.xhtml">plain</a>) (<a href="mathAdisplay2-form.xhtml">form</a>) (<a href="mathAdisplay2-slideshow.xhtml">slideshow</a>)</td></tr><tr><td style="text-align: right" valign="top">File:</td><td>General/Math/mathAdisplay2</td></tr><tr><td style="text-align: right" valign="top">CVS-ID:</td><td></td></tr><tr><td style="text-align: right" valign="top">Author:</td><td>Design Science, Inc. (D. Doyle, R.Miner)</td></tr><tr><td style="text-align: right" valign="top">Description:</td><td>test of display attribute, when combined with mode</td></tr><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="mathAdisplay2.png" alt="Created by: webeq"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><p xmlns="">
+    <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline" mode="display">
+      <mfrac>
+        <mi>x</mi>
+        <mi>y</mi>
+      </mfrac>
+    </math>
+    <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" mode="inline">
+      <mfrac>
+        <mi>x</mi>
+        <mi>y</mi>
+      </mfrac>
+    </math>
+    </p></span><hr></hr><p><b>Source Code</b>:</p><pre><src xmlns="">
+    &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML" mode="display"&gt;
+      &lt;mfrac&gt;
+        &lt;mi&gt;x&lt;/mi&gt;
+        &lt;mi&gt;y&lt;/mi&gt;
+      &lt;/mfrac&gt;
+    &lt;/math&gt;
+    &lt;math display="block" xmlns="http://www.w3.org/1998/Math/MathML" mode="inline"&gt;
+      &lt;mfrac&gt;
+        &lt;mi&gt;x&lt;/mi&gt;
+        &lt;mi&gt;y&lt;/mi&gt;
+      &lt;/mfrac&gt;
+    &lt;/math&gt;
+  </src></pre><hr></hr><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../General/Math/mathAdisplay1-slideshow.xhtml";
+		} else {
+		window.location.href = "../../General/Math/mathAdisplay1-slideshow.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../General/Math/mathAmacros1-slideshow.xhtml";
+		} else {
+		window.location.href = "../../General/Math/mathAmacros1-slideshow.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

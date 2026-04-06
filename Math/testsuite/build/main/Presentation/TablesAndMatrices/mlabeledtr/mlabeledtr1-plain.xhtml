@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case mlabeledtr1</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../../Presentation/ScriptsAndLimits/munderover/munderover_colors-plain.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../../..//overview.html">testsuite</a> &gt; <a target="toc_plain" href="../../../toc-plain.xhtml#Presentation/">Presentation</a> &gt; <a target="toc_plain" href="../../../toc-plain.xhtml#Presentation/TablesAndMatrices/">TablesAndMatrices</a> &gt; <a target="toc_plain" href="../../../toc-plain.xhtml#Presentation/TablesAndMatrices/mlabeledtr/">mlabeledtr</a> &gt; mlabeledtr1
+   ) </td><td style="text-align: right"><a href="../../../Presentation/TablesAndMatrices/mlabeledtr/mlabeledtrAside1-plain.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="mlabeledtr1.png" alt="Created by: webeq"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mtable frame="solid" columnlines="solid" rowlines="solid">
+    <mlabeledtr>
+      <mtd>
+        <mtext>1st</mtext>
+      </mtd>
+      <mtd>
+        <mfrac>
+          <mrow>
+            <mi>a</mi>
+            <mo>+</mo>
+            <mn>1</mn>
+          </mrow>
+          <mn>2</mn>
+        </mfrac>
+      </mtd>
+      <mtd>
+        <mi>b</mi>
+      </mtd>
+      <mtd>
+        <mi>c</mi>
+      </mtd>
+    </mlabeledtr> 
+    <mlabeledtr>
+      <mtd>
+        <mtext>2nd</mtext>
+      </mtd>
+      <mtd>
+        <mi>x</mi>
+      </mtd>
+      <mtd>
+        <mrow>
+          <mfrac>
+            <mn>2</mn>
+            <mn>3</mn>
+          </mfrac>
+          <mi>y</mi>
+          <mo>+</mo>
+          <mn>5</mn>
+        </mrow>
+      </mtd>
+      <mtd>
+        <mi>z</mi>
+      </mtd>
+    </mlabeledtr> 
+    <mlabeledtr>
+      <mtd>
+        <mtext>3rd</mtext>
+      </mtd>
+      <mtd>
+        <mn>1</mn>
+      </mtd>
+      <mtd>
+        <mn>2</mn>
+      </mtd>
+      <mtd>
+        <mn>5</mn>
+      </mtd>
+    </mlabeledtr>
+  </mtable> 
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/ScriptsAndLimits/munderover/munderover_colors-plain.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/ScriptsAndLimits/munderover/munderover_colors-plain.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/TablesAndMatrices/mlabeledtr/mlabeledtrAside1-plain.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/TablesAndMatrices/mlabeledtr/mlabeledtrAside1-plain.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

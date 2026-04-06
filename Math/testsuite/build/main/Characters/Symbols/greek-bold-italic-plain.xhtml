@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case greek-bold-italic</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../Characters/Symbols/fraktur-plain.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../..//overview.html">testsuite</a> &gt; <a target="toc_plain" href="../../toc-plain.xhtml#Characters/">Characters</a> &gt; <a target="toc_plain" href="../../toc-plain.xhtml#Characters/Symbols/">Symbols</a> &gt; greek-bold-italic
+   ) </td><td style="text-align: right"><a href="../../Characters/Symbols/greek-bold-plain.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="greek-bold-italic.png" alt="Created by: MathEX"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mtable columnalign="left">
+    <mtr>
+      <mtd>
+        <mtext>&#x1D71C;&#x1D71D;&#x1D71E;&#x1D71F;&#x1D720;&#x1D721;&#x1D722;&#x1D723;&#x1D724;&#x1D725;&#x1D726;&#x1D727;&#x1D728;&#x1D729;&#x1D72A;&#x1D72B;&#x1D72C;&#x1D72D;&#x1D72E;&#x1D72F;&#x1D730;&#x1D731;&#x1D732;&#x1D733;&#x1D734;&#x1D735;</mtext>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mtext>&#x1D736;&#x1D737;&#x1D738;&#x1D739;&#x1D73A;&#x1D73B;&#x1D73C;&#x1D73D;&#x1D73E;&#x1D73F;&#x1D740;&#x1D741;&#x1D742;&#x1D743;&#x1D744;&#x1D745;&#x1D746;&#x1D747;&#x1D748;&#x1D749;&#x1D74A;&#x1D74B;&#x1D74C;&#x1D74D;&#x1D74E;&#x1D74F;&#x1D750;&#x1D751;&#x1D752;&#x1D753;&#x1D754;&#x1D755;</mtext>
+      </mtd>
+    </mtr>
+  </mtable>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/fraktur-plain.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/fraktur-plain.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../Characters/Symbols/greek-bold-plain.xhtml";
+		} else {
+		window.location.href = "../../Characters/Symbols/greek-bold-plain.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>

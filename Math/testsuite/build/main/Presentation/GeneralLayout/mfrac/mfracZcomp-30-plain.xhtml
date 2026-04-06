@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:m="http://www.w3.org/1998/Math/MathML" xml:lang="en"><head><title> W3C MathML TestSuite: Version 3: Test-case mfracZcomp-30</title>
+ </head><body onload="makeSureWeFocus();" style="background: #ffffff"><table style="font-size:small; background-color:#DDDDDD" width="100%" cellpadding="5"><tr><td><a href="../../../Presentation/GeneralLayout/mfrac/mfracZcomp-29-plain.xhtml">
+    prev </a></td><td style="text-align:center">
+   ( <a href="../../..//overview.html">testsuite</a> &gt; <a target="toc_plain" href="../../../toc-plain.xhtml#Presentation/">Presentation</a> &gt; <a target="toc_plain" href="../../../toc-plain.xhtml#Presentation/GeneralLayout/">GeneralLayout</a> &gt; <a target="toc_plain" href="../../../toc-plain.xhtml#Presentation/GeneralLayout/mfrac/">mfrac</a> &gt; mfracZcomp-30
+   ) </td><td style="text-align: right"><a href="../../../Presentation/GeneralLayout/mfrac/mfracZcomp-31-plain.xhtml">
+    next</a></td></tr></table><p></p><div style="margin:5%"><table style="background:#DDDDDD" cellpadding="4"><tr><td colspan="2"><hr></hr></td></tr><tr valign="top"><td><p>Sample Rendering:</p><table><tr><td><img src="mfracZcomp-30.png" alt="Created by: MathPlayer"></img></td></tr></table></td></tr></table><p><b>Your browser's rendering</b>:</p><span style="font-size:120%"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mstyle displaystyle="true" scriptlevel="0">
+    <mrow>
+      <mi mathcolor="gray">HypergeomDist</mi>
+      <mo>&#x02061;</mo>
+      <mrow>
+        <mo form="prefix" fence="true" stretchy="true" lspace="0em" rspace="0em">(</mo>
+        <mrow>
+          <mi>x</mi>
+          <mo form="infix">;</mo>
+          <mrow>
+            <mi>M</mi>
+            <mo form="infix">,</mo>
+            <mi>K</mi>
+            <mo form="infix">,</mo>
+            <mi>n</mi>
+          </mrow>
+        </mrow>
+        <mo form="postfix" fence="true" stretchy="true" lspace="0em" rspace="0em">)</mo>
+      </mrow>
+    </mrow>
+    <mo form="infix">=</mo>
+    <mrow>
+      <munderover>
+        <mo form="prefix" movablelimits="false" largeop="false" stretchy="true" maxsize="1.4" minsize="1.4">&#x02211;</mo>
+        <mrow>
+          <mi>k</mi>
+          <mo form="infix">=</mo>
+          <mn>0</mn>
+        </mrow>
+        <mi>x</mi>
+      </munderover>
+      <mfrac>
+        <mrow>
+          <mrow>
+            <mo form="prefix" fence="true" stretchy="true" lspace="0em" rspace="0em">(</mo>
+            <mfrac linethickness="0">
+              <mi>K</mi>
+              <mi>k</mi>
+            </mfrac>
+            <mo form="postfix" fence="true" stretchy="true" lspace="0em" rspace="0em">)</mo>
+          </mrow>
+          <mo>&#x02062;</mo>
+          <mrow>
+            <mo form="prefix" fence="true" stretchy="true" lspace="0em" rspace="0em">(</mo>
+            <mfrac linethickness="0">
+              <mrow>
+                <mi>M</mi>
+                <mo form="infix">-</mo>
+                <mi>K</mi>
+              </mrow>
+              <mrow>
+                <mi>n</mi>
+                <mo form="infix">-</mo>
+                <mi>k</mi>
+              </mrow>
+            </mfrac>
+            <mo form="postfix" fence="true" stretchy="true" lspace="0em" rspace="0em">)</mo>
+          </mrow>
+        </mrow>
+        <mrow>
+          <mo form="prefix" fence="true" stretchy="true" lspace="0em" rspace="0em">(</mo>
+          <mfrac linethickness="0">
+            <mi>M</mi>
+            <mi>n</mi>
+          </mfrac>
+          <mo form="postfix" fence="true" stretchy="true" lspace="0em" rspace="0em">)</mo>
+        </mrow>
+      </mfrac>
+    </mrow>
+  </mstyle>
+</math></span><script type="text/javascript">
+function keydownhandler(myEvent) {
+  if(document.all) {
+      if (!myEvent) {
+        myEvent = window.event;	
+    }
+    if(false) {return true;}
+    else if (myEvent.keyCode==37) { gotoPrevious(); return false;}else if (myEvent.keyCode==39) { gotoNext(); return false; }
+    else return true;
+    return false;
+  }
+ 
+  if(false) {return true;}
+  else if (myEvent.which==37) { gotoPrevious(); return false;} else if (myEvent.which==39) { gotoNext(); return false; }
+  else return true;
+  return false;
+}
+
+function makeSureWeFocus() {
+  window.focus();
+}
+
+  
+
+
+// embed keyboard handling
+
+//FireFox and friends
+
+if (document.getElementsByTagName){
+  if (!document.all) {
+    document.addEventListener('keydown',keydownhandler,true);	
+  }  
+}
+
+// InternetExplorer
+if (document.all) {
+	document.onkeydown = keydownhandler;
+}
+
+
+function setResultAndGo(i) {
+  document.getElementById(i).checked = true;
+  document.getElementById("test-form").submit();
+}
+
+
+
+
+
+
+function gotoPrevious() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/GeneralLayout/mfrac/mfracZcomp-29-plain.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/GeneralLayout/mfrac/mfracZcomp-29-plain.xhtml";
+	}
+}
+function gotoNext() { 
+	if (document.location) {
+		document.location.href = "../../../Presentation/GeneralLayout/mfrac/mfracZcomp-31-plain.xhtml";
+		} else {
+		window.location.href = "../../../Presentation/GeneralLayout/mfrac/mfracZcomp-31-plain.xhtml";
+	}
+}
+
+window.name = "testsuite";
+</script></div></body></html>
