@@ -1,0 +1,40 @@
+= Scraper
+
+Downloads the full W3C MathML 3 testsuite from
+https://www.w3.org/Math/testsuite/build/main/overview.html into the parent directory.
+
+== Setup
+
+[source,bash]
+----
+pip install -r requirements.txt
+----
+
+== Usage
+
+[source,bash]
+----
+python3 scrape.py
+----
+
+The script is idempotent — re-running it skips files already on disk and only
+downloads missing or incomplete files. It performs a recursive crawl starting from
+the testsuite overview page, following all `href` and `src` links that stay within
+the `https://www.w3.org/Math/testsuite/build/` base URL.
+
+== Output
+
+Files are saved under `Math/testsuite/build/main/` mirroring the remote directory
+structure, e.g. a test at
+`https://www.w3.org/Math/testsuite/build/main/Content/ArithmeticAlgebraLogic/abs/abs1.mml`
+is saved to `Math/testsuite/build/main/Content/ArithmeticAlgebraLogic/abs/abs1.mml`.
+
+Concurrent downloads (20 by default) keep the run fast (~2–3 minutes for the full suite).
+
+== What is downloaded
+
+* `.mml` files — raw MathML source (primary test data)
+* `.xhtml` files — test pages in 5 view variants (`full`, `full5`, `simple`, `plain`, `form`, `slideshow`)
+* `.png` / `.gif` files — reference rendering images (some are shared across multiple tests)
+
+Navigation infrastructure files (`overview.html`, `toc-*.xhtml`, `frameset-*.xhtml`) are also downloaded.

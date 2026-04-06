@@ -12,8 +12,8 @@ This repo is a local mirror of the W3C MathML 3 Full Testsuite.
 ## Running the scraper
 
 ```bash
-pip install aiohttp
-python3 scrape.py
+pip install -r requirements.txt
+python3 scripts/scrape.py
 ```
 
 The scraper is idempotent — re-running it skips existing files.

@@ -9,6 +9,13 @@ scraped from https://www.w3.org/Math/testsuite/build/main/overview.html .
 * Base URL: `https://www.w3.org/Math/testsuite/build/`
 * Original testsuite runner: http://i2geo.net/mml-testsuite/main/
 
+== Why this repo exists
+
+The W3C provides a downloadable testsuite for https://www.w3.org/Math/testsuite/mml2-testsuite/testsuite.zip[MathML v2],
+but no such archive exists for MathML v3.
+This repo provides a scraped copy so the MathML v3 testsuite is locally available.
+A similar scraper would be needed for any future MathML v4 testsuite.
+
 == Contents
 
 [cols="2,1",options="header"]
@@ -71,9 +78,8 @@ This work is provided AS IS without warranty; see the license for details.
 
 [source,bash]
 ----
-# Install dependency
-pip install aiohttp
+pip install -r requirements.txt
 
-# Run the scraper (idempotent)
-python3 scrape.py
+# Run from the repo root
+python3 scripts/scrape.py
 ----
